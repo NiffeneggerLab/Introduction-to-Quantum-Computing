@@ -1,6 +1,6 @@
-# Intro to Quantum Computing - ECE 550/650
+# Intro to Quantum Computing
 
-© Robert Niffenegger (2025)
+© Robert Niffenegger (2027)
 
 rniffene@ucr.edu
 
