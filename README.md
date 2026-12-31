@@ -2,7 +2,7 @@
 
 © Robert Niffenegger (2025)
 
-rniffenegger@umass.edu
+rniffene@ucr.edu
 
 ### Quantum Optics →  Qubits → Quantum Algorithms
 
